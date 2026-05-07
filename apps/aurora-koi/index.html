@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Aurora Koi — Gravity Pond</title>
+    <meta name="description" content="A neon interactive canvas pond where koi constellations orbit your touch." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="pond" aria-label="Interactive neon gravity pond"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="hud topbar">
+      <a class="back" href="../../" aria-label="Back to gallery">← DanApps</a>
+      <div class="title"><span>Aurora Koi</span><small>Gravity Pond</small></div>
+    </header>
+    <section class="hud panel" aria-label="Controls">
+      <p class="hint"><strong>Move</strong> to bend the pond. <strong>Hold / drag</strong> to pull koi into orbit. <strong>Click / tap</strong> to bloom a nebula.</p>
+      <div class="controls">
+        <button id="bloom" type="button">Hyperbloom</button>
+        <button id="shuffle" type="button">New ecosystem</button>
+        <button id="clear" type="button">Clear trails</button>
+      </div>
+      <label class="slider"><span>Gravity</span><input id="gravity" type="range" min="0" max="100" value="58" /></label>
+    </section>
+    <div class="hud meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <script src="script.js"></script>
+  </body>
+</html>
